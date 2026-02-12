@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kanchan | Personal Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            background: rgba(0, 0, 0, 0.4);
+            padding: 40px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 500px;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 25px;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            margin: 8px;
+            border-radius: 25px;
+            text-decoration: none;
+            color: white;
+            background: #ff4b2b;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #ff416c;
+            transform: scale(1.05);
+        }
+
+        footer {
+            margin-top: 25px;
+            font-size: 15px;
+            opacity: 0.9;
+        }
+
+        .love {
+            margin-top: 10px;
+            font-size: 16px;
+            color: #ff9ecd;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Hi, I'm Kanchan 👋</h1>
+    <p>Welcome to my personal webpage. I build cool stuff & love creativity.</p>
+
+    <a href="https://instagram.com" class="btn" target="_blank">Instagram</a>
+    <a href="https://youtube.com" class="btn" target="_blank">YouTube</a>
+    <a href="mailto:your@email.com" class="btn">Contact Me</a>
+
+    <footer>
+        © 2026 Kanchan | All Rights Reserved
+        <div class="love">Made with ❤️ for Kanchan</div>
+    </footer>
+</div>
+
+</body>
+</html>
